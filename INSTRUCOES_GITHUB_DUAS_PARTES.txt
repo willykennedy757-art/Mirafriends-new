@@ -1,0 +1,20 @@
+MIRAFRIENDS 4.7.0 — ZIP EM DUAS PARTES
+
+IMPORTANTE: são duas partes do MESMO SITE, não são dois projetos.
+
+1. Extraia o ZIP PARTE 1 diretamente na raiz do repositório GitHub.
+2. Extraia o ZIP PARTE 2 na EXATA MESMA pasta, mesclando os arquivos.
+3. Não crie subpastas chamadas Parte 1, Parte 2 ou MiraFriends.
+4. Não envie os dois ZIPs compactados ao Netlify como se fossem o site; primeiro extraia e junte os arquivos.
+5. Depois de juntar, confirme que index.html, app.js, app.css, sw.js e MiraDM__admin__index.html estão no nível raiz.
+6. Publique essa raiz como Static Site (Publish Directory: .; sem Build Command).
+
+Cada arquivo aparece em apenas uma das partes e cada ZIP contém no máximo 100 arquivos. A soma das duas partes reconstitui o projeto completo.
+
+MiraServer continua no Render e não faz parte destes dois ZIPs. A API permanece https://mirafriends-big-update.onrender.com.
+
+Pacotes gerados nesta entrega:
+- MiraFriends_Web_4.7.0_PARTE_1.zip — 93 arquivos.
+- MiraFriends_Web_4.7.0_PARTE_2.zip — 93 arquivos.
+
+Cada arquivo está no nível raiz dos ZIPs. Não há subpastas nos arquivos compactados.

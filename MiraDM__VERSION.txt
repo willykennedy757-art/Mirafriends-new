@@ -1,0 +1,3 @@
+MiraDM 5.1.0
+
+Central administrativa integrada na mesma tela do MiraFriends. Sessão de equipe validada pelo MiraServer; contas oficiais abrem no próprio MiraFriends por sessão delegada. API esperada: MiraFriends Server 3.0.0.

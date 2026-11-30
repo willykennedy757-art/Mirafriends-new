@@ -1,0 +1,59 @@
+{
+  "version": "5.1.0",
+  "file_count": 9,
+  "purpose": "MiraDM administrativo integrado em uma camada na mesma tela do MiraFriends; abertura de contas oficiais no próprio aplicativo por sessão delegada.",
+  "authentication": {
+    "entry": "embedded_from_mirafriends_session",
+    "same_site": true,
+    "popup_required": false,
+    "official_account_session": "server_delegated_token",
+    "server_role_checks": true
+  },
+  "files": [
+    {
+      "path": "MiraDM__admin__index.html",
+      "size_bytes": 57767,
+      "sha256": "0f1940ea8af947decc6fac61632c68e60e0c873658f7aa4422ca370fbd242d9b"
+    },
+    {
+      "path": "MiraDM__index.html",
+      "size_bytes": 7096,
+      "sha256": "e78917c070d4ab900ac6cca75ab023feab60c3f414b735f3d483618172b3cafd"
+    },
+    {
+      "path": "MiraDM__app.js",
+      "size_bytes": 34763,
+      "sha256": "4c6046299bf08479e22e4f9c81c5ff7bfd7e8ed07972f91d81411dc190a0d092"
+    },
+    {
+      "path": "MiraDM__app.css",
+      "size_bytes": 16290,
+      "sha256": "e616cd53f911b906b693fb086081f1115352c1fea70d996a7eb4537340e09875"
+    },
+    {
+      "path": "MiraDM__mf-cloud-config.js",
+      "size_bytes": 317,
+      "sha256": "5dc3bd56412fe2ab2f01859177ecf2a426fbd8823ba94d841525e5b62cf8b73f"
+    },
+    {
+      "path": "MiraDM__manifest.webmanifest",
+      "size_bytes": 709,
+      "sha256": "e1ebb3f1c55de1d0828404f9f97150036d25f84b3c2d4e0265fbdb09ea3f330e"
+    },
+    {
+      "path": "MiraDM__assets__icon.svg",
+      "size_bytes": 597,
+      "sha256": "1e34ac2763a56474fe86629a95babf8479ab528284755c7cc13b0da5a098dac6"
+    },
+    {
+      "path": "MiraDM__assets__logo.svg",
+      "size_bytes": 492,
+      "sha256": "27c8b510c7e0749986cc5ea1b018e662f0b653eabe10b9ef7b94cfc23d1e5a31"
+    },
+    {
+      "path": "MiraDM__assets__pwa-192.png",
+      "size_bytes": 16880,
+      "sha256": "826a5a34e4afd7732194bf9f89a5aab151aec34a9a5a69c6d40bb15f1a758e05"
+    }
+  ]
+}
